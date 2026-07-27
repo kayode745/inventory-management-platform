@@ -1,0 +1,13 @@
+target/
+*.class
+.idea/
+*.iml
+.settings/
+.classpath
+.factorypath
+.project
+.mvn/wrapper/maven-wrapper.jar
+.vscode/
+.DS_Store
+*.log
+HELP.md
